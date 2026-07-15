@@ -1,0 +1,4 @@
+envelope-rules:
+  active: true
+  ForbiddenSensitiveLogs:
+    active: true

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- The physical envelope outline -->
+    <path
+        android:strokeColor="@color/ledger"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M24,34 h60 v40 h-60 z" />
+        
+    <!-- The envelope top fold flap -->
+    <path
+        android:strokeColor="@color/ledger"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M24,34 L54,55 L84,34" />
+        
+    <!-- A representation of ledger lines / money emerging from inside -->
+    <path
+        android:strokeColor="@color/ledger"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,44 h40 M34,50 h30" />
+</vector>
