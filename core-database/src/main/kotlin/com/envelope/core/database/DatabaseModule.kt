@@ -21,6 +21,12 @@ abstract class DatabaseModule {
         impl: ThemePreferencesImpl
     ): ThemePreferences
 
+    @Binds
+    @Singleton
+    abstract fun bindLedgerRepository(
+        impl: LedgerRepositoryImpl
+    ): com.envelope.core.domain.LedgerRepository
+
     companion object {
         @Provides
         @Singleton
